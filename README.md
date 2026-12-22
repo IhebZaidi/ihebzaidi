@@ -41,7 +41,8 @@ I build data and AI applications end to end: Python APIs, retrieval-augmented ge
 ## <img src="assets/icons/education.svg" width="22" height="22" alt=""> Education
 
 - **Engineering degree in computer science, software engineering**, ESPRIT, 2022 – 2025
-- **Bachelor's degree, big data and data analysis**, École Centrale Supérieure Privée d'Informatique et Télécommunications, 2019 – 2022
+- **Licence in computer science (3-year degree), big data and data analysis**, École Centrale Supérieure Privée d'Informatique et Télécommunications, 2019 – 2022
+- **Baccalauréat in technical sciences (high school diploma)**, Lycée de Médenine, 2018 – 2019
 
 ## <img src="assets/icons/languages.svg" width="22" height="22" alt=""> Languages
 
