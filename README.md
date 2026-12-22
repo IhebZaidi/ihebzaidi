@@ -1,35 +1,46 @@
+# Iheb Zaidi
 
-### Hi there, I'm <a href="" target="_blank">Iheb Zaidi</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+**Software & Data Engineer** at Elyadata, Tunis
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/iheb-zaidi-345a0a18b/)
-[![Website Badge](https://img.shields.io/badge/Website-3b5998?style=flat-square&logo=google-chrome&logoColor=white)]()
+I build data and AI applications end to end: Python APIs, retrieval-augmented generation (RAG), web interfaces, and the Docker and Kubernetes setup that runs them.
 
-### Glad to see you here! &nbsp; ![](https://visitor-badge.glitch.me/badge?page_id=ihebzaidi.ihebzaidi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Iheb_Zaidi-0a66c2)](https://www.linkedin.com/in/iheb-zaidi-345a0a18b/)
+[![Email](https://img.shields.io/badge/Email-iheb.zaidi.med%40gmail.com-1f6f63)](mailto:iheb.zaidi.med@gmail.com)
 
-I am a software engineering and an aspiring data engineer. I love coding, exploring new technologies, and solving challenging problems. My current focus is on machine learning, data engineering, and web development.
+## Selected projects
 
-As a software engineer, I enjoy learning and working on projects that push the boundaries of technology.
+| Project | What it does | Built with |
+|---|---|---|
+| [**masque-donnees**](https://github.com/IhebZaidi/masque-donnees) | Command-line tool that masks personal data in files, fully offline. Tested on Linux, Windows and macOS. | Python, spaCy (optional), Docker, GitHub Actions |
+| [**RAG**](https://github.com/IhebZaidi/RAG) | Web app that answers questions about a CV in PDF or DOCX format | FastAPI, Angular, FAISS, Phi-3.5, Docker |
+| [**Sales forecasting**](https://github.com/IhebZaidi/ProjetSatge) | Trains and compares four forecasting models on a sales CSV file | FastAPI, LSTM, XGBoost, LightGBM, scikit-learn |
+| [**demo-renovate**](https://github.com/IhebZaidi/demo-renovate) | Demo of automated dependency updates on an API with a database | FastAPI, PostgreSQL, Renovate, Docker |
 
-<img align="right" alt="GIF" src="https://github.com/Gapur/Gapur/blob/master/coding.gif?raw=true" width="408" height="318" />
-  
+## What I work with
 
-**Talking about Personal Stuffs:**
+| Area | Tools |
+|---|---|
+| **Languages** | Python, Java, SQL, PHP, C, C++ |
+| **Backend** | FastAPI, Spring Boot, REST APIs |
+| **Frontend** | Angular, Next.js |
+| **Data** | Spark, Kafka, Hadoop, Pandas |
+| **AI and ML** | RAG, embeddings, LangChain, time series, scikit-learn |
+| **DevOps** | Docker, Kubernetes, Helm, Jenkins, Linux |
+| **Monitoring** | Prometheus, Grafana, Jaeger |
+| **Databases** | PostgreSQL, MySQL, MongoDB, ChromaDB |
 
-- 👨🏻‍💻 I’m currently working on a project involving time series forecasting using FastAPI;
-- 🚀 I’m learning Kubernetes, Docker, and advanced machine learning models;
-- 💬 Ask me about data engineering, Python, or FastAPI, I'm happy to help;
-- 📫 How to reach me: iheb.zaidi.med@gmail.com;
+## Experience
 
+- **Software Data Engineer, Elyadata** (Nov. 2025 – present): full-stack applications, RAG systems, Kubernetes deployments with Helm
+- **Final-year internship, Elyadata** (Feb. – Jul. 2025): multimodal RAG system for text, audio, images and video
+- **Machine learning internship, Elyadata** (Jun. – Aug. 2024): sales forecasting
+- **Software and data internship, Agence Tunisienne d'Internet** (Jul. – Aug. 2023): administration area of the national registry
+- **Software and data internship, Elyadata** (Jan. – Jun. 2022): real-time monitoring with Kafka and Spark Streaming
+- **Software and data internship, Elyadata** (Jun. – Aug. 2021): REST APIs with FastAPI and MySQL
 
-</br>
+## Education
 
-📊 **This Week I Spent My Time On:**
-<!--START_SECTION:waka-->
-```text
-No Activity tracked this Week
-```
-<!--END_SECTION:waka-->
+- **Engineering degree in computer science, software engineering**, ESPRIT, 2022 – 2025
+- **Bachelor's degree, big data and data analysis**, École Centrale Supérieure Privée d'Informatique et Télécommunications, 2019 – 2022
 
-
-
-
+I speak Arabic, French and English.
