@@ -1,5 +1,9 @@
 ![Iheb Zaidi, Software Data Engineer](assets/banner.svg)
 
+<a href="https://github.com/IhebZaidi"><img src="assets/lang/en-on.svg" height="34" alt="English"></a>
+<a href="README.fr.md"><img src="assets/lang/fr.svg" height="34" alt="Français"></a>
+<a href="README.ar.md"><img src="assets/lang/ar.svg" height="34" alt="العربية"></a>
+
 **Software Data Engineer** based in Tunisia
 
 I build data and AI applications end to end: Python APIs, retrieval-augmented generation (RAG), web interfaces, and the Docker and Kubernetes setup that runs them.
@@ -34,15 +38,15 @@ I build data and AI applications end to end: Python APIs, retrieval-augmented ge
 - **Software Data Engineer, Elyadata** (Nov. 2025 – present): full-stack applications, RAG systems, Kubernetes deployments with Helm
 - **Final-year internship, Elyadata** (Feb. – Jul. 2025): multimodal RAG system for text, audio, images and video
 - **Machine learning internship, Elyadata** (Jun. – Aug. 2024): sales forecasting
-- **Software and data internship, Agence Tunisienne d'Internet** (Jul. – Aug. 2023): administration area of the national registry
+- **Software and data internship, Tunisian Internet Agency (ATI)** (Jul. – Aug. 2023): administration area of the national registry
 - **Software and data internship, Elyadata** (Jan. – Jun. 2022): real-time monitoring with Kafka and Spark Streaming
 - **Software and data internship, Elyadata** (Jun. – Aug. 2021): REST APIs with FastAPI and MySQL
 
 ## <img src="assets/icons/education.svg" width="22" height="22" alt=""> Education
 
 - **Engineering degree in computer science, software engineering**, ESPRIT, 2022 – 2025
-- **Licence in computer science (3-year degree), big data and data analysis**, École Centrale Supérieure Privée d'Informatique et Télécommunications, 2019 – 2022
-- **Baccalauréat in technical sciences (high school diploma)**, Lycée de Médenine, 2018 – 2019
+- **Bachelor's degree in computer science, big data and data analysis**, École Centrale, private school of computer science and telecommunications, 2019 – 2022
+- **High school diploma in technical sciences**, Medenine High School, 2018 – 2019
 
 ## <img src="assets/icons/languages.svg" width="22" height="22" alt=""> Languages
 
