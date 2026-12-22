@@ -6,7 +6,7 @@
 
 ### Glad to see you here! &nbsp; ![](https://visitor-badge.glitch.me/badge?page_id=ihebzaidi.ihebzaidi)
 
-I am a software engineering student and an aspiring data engineer. I love coding, exploring new technologies, and solving challenging problems. My current focus is on machine learning, data engineering, and web development.
+I am a software engineering and an aspiring data engineer. I love coding, exploring new technologies, and solving challenging problems. My current focus is on machine learning, data engineering, and web development.
 
 As a software engineer, I enjoy learning and working on projects that push the boundaries of technology.
 
