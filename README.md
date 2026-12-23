@@ -37,9 +37,9 @@ I build data and AI applications end to end: Python APIs, retrieval-augmented ge
 
 - **Software Data Engineer, Elyadata** (Nov. 2025 – present): full-stack applications, RAG systems, Kubernetes deployments with Helm
 - **Final-year internship, Elyadata** (Feb. – Jul. 2025): multimodal RAG system for text, audio, images and video
-- **Machine learning internship, Elyadata** (Jun. – Aug. 2024): sales forecasting
+- **Machine learning internship, Elyadata** (Jul. – Aug. 2024): sales forecasting
 - **Software and data internship, Tunisian Internet Agency (ATI)** (Jul. – Aug. 2023): administration area of the national registry
-- **Software and data internship, Elyadata** (Jan. – Jun. 2022): real-time monitoring with Kafka and Spark Streaming
+- **Software and data internship, Elyadata** (Feb. – Jun. 2022): real-time monitoring with Kafka and Spark Streaming
 - **Software and data internship, Elyadata** (Jun. – Aug. 2021): REST APIs with FastAPI and MySQL
 
 ## <img src="assets/icons/education.svg" width="22" height="22" alt=""> Education

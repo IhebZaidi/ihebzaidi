@@ -37,9 +37,9 @@ Je conçois des applications de données et d'IA de bout en bout : API Python, g
 
 - **Software Data Engineer, Elyadata** (nov. 2025 – aujourd'hui) : applications full-stack, systèmes RAG, déploiements Kubernetes avec Helm
 - **Stage de fin d'études, Elyadata** (févr. – juil. 2025) : système RAG multimodal pour le texte, l'audio, l'image et la vidéo
-- **Stage en machine learning, Elyadata** (juin – août 2024) : prévision des ventes
+- **Stage en machine learning, Elyadata** (juil. – août 2024) : prévision des ventes
 - **Stage logiciel et données, Agence Tunisienne d'Internet (ATI)** (juil. – août 2023) : espace d'administration du registre national
-- **Stage logiciel et données, Elyadata** (janv. – juin 2022) : supervision en temps réel avec Kafka et Spark Streaming
+- **Stage logiciel et données, Elyadata** (févr. – juin 2022) : supervision en temps réel avec Kafka et Spark Streaming
 - **Stage logiciel et données, Elyadata** (juin – août 2021) : API REST avec FastAPI et MySQL
 
 ## <img src="assets/icons/education.svg" width="22" height="22" alt=""> Formation
