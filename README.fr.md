@@ -21,6 +21,8 @@ Je conçois des applications de données et d'IA de bout en bout : API Python, g
 | [**RAG**](https://github.com/IhebZaidi/RAG) | Application web qui répond à des questions sur un CV au format PDF ou DOCX | FastAPI, Angular, FAISS, Phi-3.5, Docker |
 | [**Prévision des ventes**](https://github.com/IhebZaidi/ProjetSatge) | Entraîne et compare quatre modèles de prévision à partir d'un fichier CSV de ventes | FastAPI, LSTM, XGBoost, LightGBM, scikit-learn |
 | [**demo-renovate**](https://github.com/IhebZaidi/demo-renovate) | Démonstration de la mise à jour automatique des dépendances d'une API avec base de données | FastAPI, PostgreSQL, Renovate, Docker |
+| [**Trocit**](https://github.com/IhebZaidi/trocit) | Application de bureau pour échanger des objets, avec communautés, dons et livraisons. Projet d'équipe à ESPRIT, 2022–2023. | JavaFX, MySQL, Stripe, Twilio |
+| [**Trocit mobile**](https://github.com/IhebZaidi/TrocMobile) | Version mobile de Trocit, avec un module par membre de l'équipe. ESPRIT, 2022–2023. | Codename One, Java, REST API |
 
 ## <img src="assets/icons/skills.svg" width="22" height="22" alt=""> Mes outils
 

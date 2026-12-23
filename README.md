@@ -21,6 +21,8 @@ I build data and AI applications end to end: Python APIs, retrieval-augmented ge
 | [**RAG**](https://github.com/IhebZaidi/RAG) | Web app that answers questions about a CV in PDF or DOCX format | FastAPI, Angular, FAISS, Phi-3.5, Docker |
 | [**Sales forecasting**](https://github.com/IhebZaidi/ProjetSatge) | Trains and compares four forecasting models on a sales CSV file | FastAPI, LSTM, XGBoost, LightGBM, scikit-learn |
 | [**demo-renovate**](https://github.com/IhebZaidi/demo-renovate) | Demo of automated dependency updates on an API with a database | FastAPI, PostgreSQL, Renovate, Docker |
+| [**Trocit**](https://github.com/IhebZaidi/trocit) | Desktop app for swapping goods, with communities, donations and deliveries. Team project at ESPRIT, 2022–2023. | JavaFX, MySQL, Stripe, Twilio |
+| [**Trocit mobile**](https://github.com/IhebZaidi/TrocMobile) | Mobile version of Trocit, one module for each member of the team. ESPRIT, 2022–2023. | Codename One, Java, REST API |
 
 ## <img src="assets/icons/skills.svg" width="22" height="22" alt=""> What I work with
 

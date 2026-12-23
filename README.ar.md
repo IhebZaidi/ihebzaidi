@@ -23,6 +23,8 @@
 | [**RAG**](https://github.com/IhebZaidi/RAG) | تطبيق ويب يجيب عن أسئلة حول سيرة ذاتية بصيغة PDF أو DOCX | FastAPI, Angular, FAISS, Phi-3.5, Docker |
 | [**توقع المبيعات**](https://github.com/IhebZaidi/ProjetSatge) | يدرّب أربعة نماذج للتوقع ويقارن بينها انطلاقًا من ملف مبيعات CSV | FastAPI, LSTM, XGBoost, LightGBM, scikit-learn |
 | [**demo-renovate**](https://github.com/IhebZaidi/demo-renovate) | عرض توضيحي للتحديث الآلي لمكتبات واجهة برمجية متصلة بقاعدة بيانات | FastAPI, PostgreSQL, Renovate, Docker |
+| [**Trocit**](https://github.com/IhebZaidi/trocit) | تطبيق مكتبي لتبادل الأغراض، مع مجتمعات وتبرعات وتوصيل. مشروع جماعي في ESPRIT، 2022–2023. | JavaFX, MySQL, Stripe, Twilio |
+| [**Trocit mobile**](https://github.com/IhebZaidi/TrocMobile) | النسخة المحمولة من Trocit، وحدة لكل عضو في الفريق. ESPRIT، 2022–2023. | Codename One, Java, REST API |
 
 ## <img src="assets/icons/skills.svg" width="22" height="22" alt=""> الأدوات التي أستخدمها
 
