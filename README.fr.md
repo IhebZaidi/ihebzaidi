@@ -8,6 +8,7 @@
 
 Je conçois des applications de données et d'IA de bout en bout : API Python, génération augmentée par la recherche (RAG), interfaces web, et déploiement avec Docker et Kubernetes.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Voir_mon_site-e0a020)](https://cv-iheb-zaidi.vercel.app/?lang=fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Iheb_Zaidi-0a66c2)](https://www.linkedin.com/in/iheb-zaidi-345a0a18b/)
 [![Email](https://img.shields.io/badge/Email-iheb.zaidi.med%40gmail.com-1f6f63)](mailto:iheb.zaidi.med@gmail.com)
 

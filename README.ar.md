@@ -10,6 +10,7 @@
 
 أطوّر تطبيقات البيانات والذكاء الاصطناعي من البداية إلى النهاية: واجهات برمجية بلغة Python، وأنظمة التوليد المعزز بالاسترجاع (RAG)، وواجهات ويب، والنشر باستخدام Docker وKubernetes.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-%D9%85%D9%88%D9%82%D8%B9%D9%8A-e0a020)](https://cv-iheb-zaidi.vercel.app/?lang=ar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Iheb_Zaidi-0a66c2)](https://www.linkedin.com/in/iheb-zaidi-345a0a18b/)
 [![Email](https://img.shields.io/badge/Email-iheb.zaidi.med%40gmail.com-1f6f63)](mailto:iheb.zaidi.med@gmail.com)
 
