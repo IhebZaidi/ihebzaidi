@@ -8,7 +8,8 @@
 
 I build data and AI applications end to end: Python APIs, retrieval-augmented generation (RAG), web interfaces, and the Docker and Kubernetes setup that runs them.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_my_website-e0a020)](https://cv-iheb-zaidi.vercel.app/)
+[![Visit my portfolio](assets/portfolio.svg)](https://cv-iheb-zaidi.vercel.app/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Iheb_Zaidi-0a66c2)](https://www.linkedin.com/in/iheb-zaidi-345a0a18b/)
 [![Email](https://img.shields.io/badge/Email-iheb.zaidi.med%40gmail.com-1f6f63)](mailto:iheb.zaidi.med@gmail.com)
 
